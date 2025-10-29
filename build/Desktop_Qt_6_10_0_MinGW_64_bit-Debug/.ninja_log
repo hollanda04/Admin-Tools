@@ -1,0 +1,14 @@
+# ninja log v6
+7	2649	7832425255939817	AdminTools_autogen/timestamp	640b02fcf33b1e51
+7	2649	7832425255939817	AdminTools_autogen/mocs_compilation.cpp	640b02fcf33b1e51
+7	2649	7832425255939817	C:/Programas/Admin Tools/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/AdminTools_autogen/timestamp	640b02fcf33b1e51
+7	2649	7832425255939817	C:/Programas/Admin Tools/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/AdminTools_autogen/mocs_compilation.cpp	640b02fcf33b1e51
+2658	2733	7832425257069977	CMakeFiles/AdminTools.dir/AdminTools_autogen/mocs_compilation.cpp.obj	b7839c6c0c588729
+2661	10813	7832425257099852	CMakeFiles/AdminTools.dir/main.cpp.obj	baa3521e3678a1e0
+10813	11344	7832425338613362	AdminTools.exe	5e0facd3705c2113
+14	1584	7832428182998365	AdminTools_autogen/timestamp	640b02fcf33b1e51
+14	1584	7832428182998365	AdminTools_autogen/mocs_compilation.cpp	640b02fcf33b1e51
+14	1584	7832428182998365	C:/Programas/Admin Tools/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/AdminTools_autogen/timestamp	640b02fcf33b1e51
+14	1584	7832428182998365	C:/Programas/Admin Tools/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/AdminTools_autogen/mocs_compilation.cpp	640b02fcf33b1e51
+1585	10684	7832428198708330	CMakeFiles/AdminTools.dir/main.cpp.obj	baa3521e3678a1e0
+10684	11090	7832428289693711	AdminTools.exe	5e0facd3705c2113
