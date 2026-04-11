@@ -1,0 +1,22 @@
+{
+    "name": "Qt6 Development Environment",
+    "build": {
+        "dockerfile": "Dockerfile",
+        "context": ".."
+    },
+    // Configuração para permitir a renderização da interface gráfica em um servidor X11 do Host (como o VcXsrv no Windows)
+    "runArgs": [
+        "--net=host",
+        "-e", "DISPLAY=host.docker.internal:0"
+    ],
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-vscode.cpptools",
+                "ms-vscode.cmake-tools",
+                "ms-vscode.cpptools-extension-pack"
+            ]
+        }
+    },
+    "remoteUser": "vscode"
+}

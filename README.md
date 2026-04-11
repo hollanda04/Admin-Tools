@@ -75,14 +75,29 @@ Antes de rodar, certifique-se de que as seguintes ferramentas estejam instaladas
 * **CMake ou QMake:** O sistema de build utilizado pelo projeto.
 * **Qt SDK:** As bibliotecas do Qt Framework correspondentes à versão utilizada.
 
-### 2. Configuração do Projeto (Usando CMake, o padrão moderno do Qt)
+### 2. Configuração e Build (Usando CMake)
 
 ```bash
-# Criar um diretório de build para manter os arquivos de compilação separados
+
 mkdir build
 cd build
 
-# 1. Configurar o build
-# O CMake irá detectar o ambiente e gerar os Makefiles/Arquivos de Solução
-# O caminho '..' aponta para o diretório raiz do projeto onde está o CMakeLists.txt
+
 cmake ..
+cmake --build .
+```
+
+### 3. Rodando a Aplicação pelo Devcontainer (XLaunch)
+
+Como trata-se de um projeto Qt com interface rodando de dentro do Docker para o Windows, precisamos exportar o "display" usando um servidor X11.
+
+1. Abra o **XLaunch** (VcXsrv) no Windows. Certifique-se de ir avançando e marcar a opção **"Disable access control"** (sem isso, rola erro de permissão X11).
+2. No terminal, passe a variável pro container saber pra onde mandar a tela:
+   ```bash
+   export DISPLAY=host.docker.internal:0.0
+   ```
+   *(Caso não use Docker Desktop e sim WSL raiz, tente com o IP do painel resolv: `export DISPLAY=$(cat /etc/resolv.conf | grep nameserver | awk '{print $2}'):0.0`)*
+3. Dentro da pasta `build`, dispare o executável:
+   ```bash
+   ./AdminTools
+   ```

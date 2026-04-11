@@ -1,0 +1,4 @@
+/workspaces/Admin-Tools/build/CMakeFiles/AdminTools.dir
+/workspaces/Admin-Tools/build/CMakeFiles/edit_cache.dir
+/workspaces/Admin-Tools/build/CMakeFiles/rebuild_cache.dir
+/workspaces/Admin-Tools/build/CMakeFiles/AdminTools_autogen.dir
