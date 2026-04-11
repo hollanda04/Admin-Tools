@@ -12,14 +12,16 @@ set(CMAKE_AUTOUIC ON)
 set(CMAKE_AUTORCC ON)
 
 add_executable(AdminTools
-    main.cpp
-    database.cpp
-    mainwindow.cpp
-    inventory_tab.cpp
-    maintenance_tab.cpp
-    about_tab.cpp
-    host_widget.cpp
-    host_dialog.cpp
+    src/main.cpp
+    src/core/database.cpp
+    src/gui/mainwindow.cpp
+    src/gui/inventory_tab.cpp
+    src/gui/maintenance_tab.cpp
+    src/gui/about_tab.cpp
+    src/gui/host_widget.cpp
+    src/gui/host_dialog.cpp
 )
+
+target_include_directories(AdminTools PRIVATE src src/core src/gui)
 
 target_link_libraries(AdminTools PRIVATE Qt6::Widgets Qt6::Sql)
